@@ -1,7 +1,7 @@
 # EnvManager 公開チェックリスト（.vsixには含まれません）
 
 - [x] Publisher ID：`tabulane`、サポートメール：`tabulane.support@gmail.com`
-- [x] Gumroad商品「EnvManager Pro」を作成しLicense keyを有効化（価格 $29、Publish済み）
+- [x] Gumroad商品「EnvManager Pro」を作成しLicense keyを有効化（価格 $19、Publish済み）
       https://tabulane.gumroad.com/l/envmanager-pro
 - [x] 商品URLを `envmanager.purchaseUrl`、product_id を `envmanager.gumroadProductId` のdefaultに設定済み
 - [x] PayPal Connect は接続していない
