@@ -45,12 +45,12 @@
       "properties": {
         "envmanager.purchaseUrl": {
           "type": "string",
-          "default": "",
+          "default": "https://tabulane.gumroad.com/l/envmanager-pro",
           "description": "URL of the Gumroad product page. Set this before publishing."
         },
         "envmanager.gumroadProductId": {
           "type": "string",
-          "default": "",
+          "default": "jkzw27JZcdDzDFhzOgfruQ==",
           "description": "Gumroad product_id from the License key block on the product Content tab."
         }
       }
