@@ -2,7 +2,7 @@
   "name": "envmanager-pro",
   "displayName": "EnvManager - .env Editor, Validator & Exporter",
   "description": "Validate, mask and export .env files locally in VS Code. Pro unlocks JSON/YAML/example export.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "tabulane",
   "license": "MIT",
   "repository": {
