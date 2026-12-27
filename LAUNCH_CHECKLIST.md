@@ -9,5 +9,6 @@
 - [x] GitHubリポジトリ tabulane/envmanager を作成しpush
 - [x] GitHub Actions CI 成功
 - [x] GitHub Release v1.0.0 公開（VSIX添付）
-- [ ] Marketplace Trusted Publishing ポリシーを追加（tabulane / envmanager / publish.yml）
-- [ ] publish ワークフローを実行し公開
+- [x] Marketplace Trusted Publishing ポリシーを追加（tabulane / envmanager / publish.yml）
+- [x] publish ワークフローを実行し公開
+      （`Published tabulane.envmanager-pro v1.0.0`。パッケージ名 `envmanager` は既存拡張と衝突したため `envmanager-pro` に変更）
