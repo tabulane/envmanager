@@ -2,7 +2,7 @@
   "name": "envmanager-pro",
   "displayName": "EnvManager - .env Editor, Validator & Exporter",
   "description": "Validate, mask and export .env files locally in VS Code. Pro unlocks JSON/YAML/example export.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "publisher": "tabulane",
   "license": "MIT",
   "repository": {
@@ -16,11 +16,24 @@
   "engines": {
     "vscode": "^1.85.0"
   },
-  "categories": ["Other"],
-  "keywords": ["dotenv", "env", ".env", "environment", "secrets", "validator", "export"],
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "dotenv",
+    "env",
+    ".env",
+    "environment",
+    "secrets",
+    "validator",
+    "export"
+  ],
   "activationEvents": [],
   "main": "./dist/extension.js",
-  "galleryBanner": { "color": "#1E2433", "theme": "dark" },
+  "galleryBanner": {
+    "color": "#1E2433",
+    "theme": "dark"
+  },
   "scripts": {
     "vscode:prepublish": "npm run bundle",
     "compile": "tsc -p ./",
@@ -32,13 +45,34 @@
   },
   "contributes": {
     "commands": [
-      { "command": "envmanager.showMasked", "title": "EnvManager: Show Masked Values" },
-      { "command": "envmanager.validateEnv", "title": "EnvManager: Validate .env File" },
-      { "command": "envmanager.exportConverted", "title": "EnvManager: Export (Pro)" },
-      { "command": "envmanager.openPurchasePage", "title": "EnvManager: Buy Pro License" },
-      { "command": "envmanager.activateLicense", "title": "EnvManager: Activate License Key" },
-      { "command": "envmanager.deactivateLicense", "title": "EnvManager: Deactivate License Key" },
-      { "command": "envmanager.showLicenseStatus", "title": "EnvManager: Show License Status" }
+      {
+        "command": "envmanager.showMasked",
+        "title": "EnvManager: Show Masked Values"
+      },
+      {
+        "command": "envmanager.validateEnv",
+        "title": "EnvManager: Validate .env File"
+      },
+      {
+        "command": "envmanager.exportConverted",
+        "title": "EnvManager: Export (Pro)"
+      },
+      {
+        "command": "envmanager.openPurchasePage",
+        "title": "EnvManager: Buy Pro License"
+      },
+      {
+        "command": "envmanager.activateLicense",
+        "title": "EnvManager: Activate License Key"
+      },
+      {
+        "command": "envmanager.deactivateLicense",
+        "title": "EnvManager: Deactivate License Key"
+      },
+      {
+        "command": "envmanager.showLicenseStatus",
+        "title": "EnvManager: Show License Status"
+      }
     ],
     "configuration": {
       "title": "EnvManager",
@@ -52,6 +86,11 @@
           "type": "string",
           "default": "jkzw27JZcdDzDFhzOgfruQ==",
           "description": "Gumroad product_id from the License key block on the product Content tab."
+        },
+        "envmanager.allAccessProductId": {
+          "type": "string",
+          "default": "",
+          "description": "Gumroad product_id of the Tabulane All-Access subscription product. Keys from that product also activate Pro."
         }
       }
     }
